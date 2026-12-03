@@ -185,7 +185,7 @@ export default function Contact() {
 
               <div>
                 <span className="contact-form-kicker">Pošaljite upit</span>
-                <h3>Recite nam kako vam možemo pomoći.</h3>
+                <h3>Recite nam kako Vam možemo pomoći.</h3>
               </div>
             </div>
 

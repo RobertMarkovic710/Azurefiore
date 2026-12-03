@@ -3,6 +3,7 @@ import tori_img from "../assets/reviews/tori.jpeg"
 import betty_img from "../assets/reviews/betty.jpeg"
 import aria_img from "../assets/reviews/aria.jpeg"
 import edgar_img from "../assets/reviews/edgar.jpeg";
+import coco_img from "../assets/reviews/coco.jpeg";
 
 export const reviews = [
     {
@@ -39,5 +40,12 @@ export const reviews = [
         text: "Izrazito pozitivno iskustvo tijekom cijelog procesa udomljavanja. Mogli smo od samog početka pratiti razvoj mačića koji je odgajan s puno ljubavi i pažnje. Kad smo ga preuzeli, u dom smo doveli mačka koji je bio izrazito mazan, zaigran i naviknut na suživot s ljudima. Mačak je stvarno poseban, nježan i pun ljubavi. Za svaku pohvalu!",
         owner: "Marina",
         city: "Šibenik, Hrvatska"
+    },
+    {
+        name: "Coco",
+        image: coco_img,
+        text: "Draga Hana❤️ Moram Vam se javiti i reći koliko smo oduševljeni našom Coco!🥰 Svakim danom nam je sve draža i stvarno ne možemo vjerovati koliko je divna. S obzirom na to koliko je još malena, toliko je mila, nježna, smirena i dobra. Zaigrana je, ali nimalo divlja, baš nekako nježno i lijepo zaigrana. Stalno želi biti uz nas, traži društvo, obožava maženje i prava je mala maza. Čak je i toliko poslušna da nas svakodnevno iznenađuje. Zaista smo se zaljubili u nju i ne možemo biti sretniji što je baš ona došla u naš dom.❤️ Htjeli smo Vam to napisati jer se vidi koliko ljubavi, pažnje i truda ulažete u svoje mace. Coco je stvarno prekrasnog karaktera i ona je stvarno malena, predivna dušica...I naši prijatelji su oduševljeni, možda će jednog dana i maleni braco ili seka od Coco doći u Zadar.",
+        owner: "Petra",
+        city: "Zadar, Hrvatska"
     },
 ];

@@ -110,7 +110,7 @@ export default function Hero() {
           </div>
 
           <h2 className="hero-reservation-title">
-            Primamo rezervacije za novo leglo!
+            Trenutno ne primamo rezervacije za novo leglo!
           </h2>
 
           <h1 className="hero-title">
