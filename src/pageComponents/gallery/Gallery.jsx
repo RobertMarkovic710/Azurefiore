@@ -490,7 +490,7 @@ export default function Gallery() {
 
         <div className="gallery-container">
           <header className="gallery-header">
-            <span className="gallery-eyebrow">Azurefiore kolekcija</span>
+            <span className="gallery-eyebrow">Azurefiore galerija</span>
 
             <h2>
               Trenutci koji pokazuju <span>njihovu pravu narav.</span>
@@ -498,7 +498,7 @@ export default function Gallery() {
 
             <p>
               Upoznajte naše mačiće i njihove roditelje kroz pažljivo odabrane
-              fotografije iz svakodnevnog života u uzgajivačnici.
+              fotografije iz svakodnevnog života u našem domu.
             </p>
           </header>
 
@@ -532,7 +532,7 @@ export default function Gallery() {
               <GalleryCollection
                 eyebrow="Srce uzgoja"
                 title="Gloria, Quinn Juliet i Gregorio"
-                description="Roditelji naših mačića — stabilnog karaktera, raskošnog izgleda i provjerenog zdravlja."
+                description="Predstavljamo naše kućne ljubimce."
                 images={parents}
                 isLoading={!hasLoaded || isLoading}
                 onOpen={(index, triggerElement) =>
